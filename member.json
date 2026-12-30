@@ -33,5 +33,12 @@
     "password": "naga",
     "expiresAt": "2030-01-01",
     "allowOffline": true
+  },
+  {
+    "id": "c62703e8e105aee3",
+    "username": "island",
+    "password": "island",
+    "expiresAt": "2027-12-31",
+    "allowOffline": true
   }
 ]
